@@ -1,3 +1,8 @@
-2026/12/17-16:07:06.781 cd8 Reusing MANIFEST C:\Users\JuanDavidAstiasuainz\Documents\Git\Unreal_Test1\Primera_prueba\Saved\webcache_6613\Default\Site Characteristics Database/MANIFEST-000001
-2026/12/17-16:07:06.792 cd8 Recovering log #3
-2026/12/17-16:07:06.792 cd8 Reusing old log C:\Users\JuanDavidAstiasuainz\Documents\Git\Unreal_Test1\Primera_prueba\Saved\webcache_6613\Default\Site Characteristics Database/000003.log 
+2026/12/18-09:48:34.037 b4c Reusing MANIFEST C:\Users\PC RACING\Documents\GitHub\Unreal_Test1\Primera_prueba\Saved\webcache_6613\Default\Site Characteristics Database/MANIFEST-000001
+2026/12/18-09:48:34.045 b4c Recovering log #3
+2026/12/18-09:48:34.046 b4c Level-0 table #3: started
+2026/12/18-09:48:34.060 b4c Level-0 table #3: 345 bytes OK
+2026/12/18-09:48:34.067 b4c Recovering log #6
+2026/12/18-09:48:34.068 b4c Reusing old log C:\Users\PC RACING\Documents\GitHub\Unreal_Test1\Primera_prueba\Saved\webcache_6613\Default\Site Characteristics Database/000006.log 
+2026/12/18-09:48:34.072 b4c Delete type=0 #3
+2026/12/18-09:48:34.072 b4c Delete type=2 #4

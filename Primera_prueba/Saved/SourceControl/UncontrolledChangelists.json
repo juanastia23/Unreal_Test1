@@ -6,6 +6,10 @@
 			"description": "Default Uncontrolled Changelist",
 			"files": [
 				"C:/Program Files/Epic Games/UE_5.7/Engine/Content/Engine_MI_Shaders/T_Base_Tile_Diffuse.uasset",
+				"C:/Users/PC RACING/Documents/GitHub/Unreal_Test1/Primera_prueba/Content/Materials/Draw_simulation/M_DrawSimulation.uasset",
+				"C:/Users/PC RACING/Documents/GitHub/Unreal_Test1/Primera_prueba/Content/Materials/Draw_simulation/M_Copy.uasset",
+				"C:/Users/PC RACING/Documents/GitHub/Unreal_Test1/Primera_prueba/Content/BP/BP_RenderTarget.uasset",
+				"C:/Users/PC RACING/Documents/GitHub/Unreal_Test1/Primera_prueba/Content/BP/BP_Draw_Simulation.uasset",
 				"C:/Users/JuanDavidAstiasuainz/Documents/Git/Unreal_Test1/Primera_prueba/Content/Materials/M_Instance_1.uasset",
 				"C:/Users/JuanDavidAstiasuainz/Documents/Git/Unreal_Test1/Primera_prueba/Content/Materials/M_BlendingNoises.uasset",
 				"C:/Users/JuanDavidAstiasuainz/Documents/Git/Unreal_Test1/Primera_prueba/Content/Materials/MF_ColorAdjustment.uasset",
